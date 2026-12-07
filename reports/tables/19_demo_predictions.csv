@@ -1,0 +1,8 @@
+Class,pred,confidence,top2,path
+BARBUNYA,BARBUNYA,0.6925415568175357,Cali,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_barbunya.jpg
+BOMBAY,BOMBAY,0.9959965894994979,Seker,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_bombay.jpg
+CALI,CALI,0.991462355082808,Barbunya,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_cali.jpg
+DERMASON,DERMASON,0.990318206415641,Sira,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_dermason.jpg
+HOROZ,HOROZ,0.9979053205863365,Seker,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_horoz.jpg
+SEKER,SEKER,0.9983135379644744,Cali,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_seker.jpg
+SIRA,SIRA,0.979032645552358,Seker,C:\Users\Vudance\Desktop\BTNhom\reports\demo_images\demo_sira.jpg

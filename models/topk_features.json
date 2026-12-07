@@ -1,0 +1,22 @@
+{
+  "k": 15,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "ConvexArea",
+    "EquivDiameter",
+    "AspectRatio",
+    "Eccentricity",
+    "Solidity",
+    "Roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "cv_macro_f1": 0.9406561987969493,
+  "test_accuracy": 0.9210040605389442
+}

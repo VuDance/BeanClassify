@@ -1,0 +1,117 @@
+{
+  "top_features": [
+    {
+      "Feature": "Perimeter",
+      "Rank_TB": 2.75
+    },
+    {
+      "Feature": "ConvexArea",
+      "Rank_TB": 4.75
+    },
+    {
+      "Feature": "MinorAxisLength",
+      "Rank_TB": 5.25
+    },
+    {
+      "Feature": "ShapeFactor1",
+      "Rank_TB": 5.25
+    },
+    {
+      "Feature": "EquivDiameter",
+      "Rank_TB": 5.75
+    },
+    {
+      "Feature": "Area",
+      "Rank_TB": 6.0
+    },
+    {
+      "Feature": "Roundness",
+      "Rank_TB": 8.5
+    },
+    {
+      "Feature": "MajorAxisLength",
+      "Rank_TB": 8.5
+    }
+  ],
+  "ablation": [
+    {
+      "Nhom_dac_trung": "Kích thước (6)",
+      "So_dac_trung": 6,
+      "CV_Accuracy": 0.9127754477150543,
+      "CV_Accuracy_std": 0.006377219629479095,
+      "CV_MacroF1": 0.9250807030052121,
+      "CV_MacroF1_std": 0.0066075252192998825,
+      "CV_BalancedAcc": 0.9247596055130518,
+      "Delta_vs_all": -0.016222533965603247
+    },
+    {
+      "Nhom_dac_trung": "Hình dạng cơ bản (6)",
+      "So_dac_trung": 6,
+      "CV_Accuracy": 0.7577997589120106,
+      "CV_Accuracy_std": 0.008443887341031412,
+      "CV_MacroF1": 0.741971675371906,
+      "CV_MacroF1_std": 0.0104993760750188,
+      "CV_BalancedAcc": 0.7607638268134362,
+      "Delta_vs_all": -0.1993315615989093
+    },
+    {
+      "Nhom_dac_trung": "Hệ số hình dạng (4)",
+      "So_dac_trung": 4,
+      "CV_Accuracy": 0.9000370281836035,
+      "CV_Accuracy_std": 0.002267247954128886,
+      "CV_MacroF1": 0.9068359852924551,
+      "CV_MacroF1_std": 0.0019679151435137016,
+      "CV_BalancedAcc": 0.9070014799606001,
+      "Delta_vs_all": -0.03446725167836018
+    },
+    {
+      "Nhom_dac_trung": "Hình dạng + hệ số (10)",
+      "So_dac_trung": 10,
+      "CV_Accuracy": 0.929204839996915,
+      "CV_Accuracy_std": 0.0062108402182723095,
+      "CV_MacroF1": 0.9412587936164689,
+      "CV_MacroF1_std": 0.00493052371263087,
+      "CV_BalancedAcc": 0.9415223085715164,
+      "Delta_vs_all": -4.4443354346390684e-05
+    },
+    {
+      "Nhom_dac_trung": "Bất biến tỉ lệ (8)",
+      "So_dac_trung": 8,
+      "CV_Accuracy": 0.7793065290189747,
+      "CV_Accuracy_std": 0.007441907457193818,
+      "CV_MacroF1": 0.7633946414295065,
+      "CV_MacroF1_std": 0.008226307354294422,
+      "CV_BalancedAcc": 0.7834665632850291,
+      "Delta_vs_all": -0.17790859554130878
+    },
+    {
+      "Nhom_dac_trung": "Đo độc lập (6)",
+      "So_dac_trung": 6,
+      "CV_Accuracy": 0.9140677270618072,
+      "CV_Accuracy_std": 0.0062717986351848104,
+      "CV_MacroF1": 0.9264788209745646,
+      "CV_MacroF1_std": 0.006215068738143863,
+      "CV_BalancedAcc": 0.9260223244291073,
+      "Delta_vs_all": -0.014824415996250728
+    },
+    {
+      "Nhom_dac_trung": "Tất cả (16)",
+      "So_dac_trung": 16,
+      "CV_Accuracy": 0.9289281299574197,
+      "CV_Accuracy_std": 0.007825825569358175,
+      "CV_MacroF1": 0.9413032369708153,
+      "CV_MacroF1_std": 0.007213978223627035,
+      "CV_BalancedAcc": 0.9416393717027878,
+      "Delta_vs_all": 0.0
+    }
+  ],
+  "best_k": 16,
+  "parsimonious_k": 15,
+  "pca": {
+    "n_components_95": 4,
+    "n_components_99": 7,
+    "pc1_pct": 55.54137053555017,
+    "pc2_pct": 26.35492774881545,
+    "pc1_2_pct": 81.89629828436563
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "ece": 0.010367974824766889,
+  "top_pairs": [
+    {
+      "true": "DERMASON",
+      "pred": "SIRA",
+      "count": 53,
+      "share_of_class": 0.07475317348377997
+    },
+    {
+      "true": "SIRA",
+      "pred": "DERMASON",
+      "count": 36,
+      "share_of_class": 0.0683111954459203
+    },
+    {
+      "true": "DERMASON",
+      "pred": "SEKER",
+      "count": 15,
+      "share_of_class": 0.021156558533145273
+    },
+    {
+      "true": "BARBUNYA",
+      "pred": "CALI",
+      "count": 14,
+      "share_of_class": 0.052830188679245285
+    },
+    {
+      "true": "CALI",
+      "pred": "BARBUNYA",
+      "count": 11,
+      "share_of_class": 0.03374233128834356
+    }
+  ],
+  "error_by_class": [
+    {
+      "Class": "BARBUNYA",
+      "Support": 265,
+      "Errors": 22,
+      "Error_rate": 0.08301886792452828
+    },
+    {
+      "Class": "BOMBAY",
+      "Support": 104,
+      "Errors": 0,
+      "Error_rate": 0.0
+    },
+    {
+      "Class": "CALI",
+      "Support": 326,
+      "Errors": 20,
+      "Error_rate": 0.06134969325153372
+    },
+    {
+      "Class": "DERMASON",
+      "Support": 709,
+      "Errors": 68,
+      "Error_rate": 0.09590973201692521
+    },
+    {
+      "Class": "HOROZ",
+      "Support": 372,
+      "Errors": 23,
+      "Error_rate": 0.06182795698924726
+    },
+    {
+      "Class": "SEKER",
+      "Support": 406,
+      "Errors": 16,
+      "Error_rate": 0.039408866995073843
+    },
+    {
+      "Class": "SIRA",
+      "Support": 527,
+      "Errors": 57,
+      "Error_rate": 0.10815939278937381
+    }
+  ],
+  "outliers": {
+    "outlier_any": {
+      "n_normal": 2599,
+      "err_normal": 0.06694882647171985,
+      "n_outlier": 110,
+      "err_outlier": 0.2909090909090909,
+      "chi2": 72.1854831252089,
+      "p_value": 1.958915222160218e-17
+    },
+    "outlier_iforest": {
+      "n_normal": 2653,
+      "err_normal": 0.07727101394647573,
+      "n_outlier": 56,
+      "err_outlier": 0.017857142857142905,
+      "chi2": 1.9746380689011744,
+      "p_value": 0.15995641652079254
+    }
+  },
+  "confidence_bins": [
+    {
+      "Bin": "<0,4",
+      "Count": 4,
+      "Accuracy": 0.0,
+      "Mean_confidence": 0.36533489825792576
+    },
+    {
+      "Bin": "0,4–0,6",
+      "Count": 99,
+      "Accuracy": 0.5555555555555556,
+      "Mean_confidence": 0.5306012977899593
+    },
+    {
+      "Bin": "0,6–0,8",
+      "Count": 227,
+      "Accuracy": 0.6255506607929515,
+      "Mean_confidence": 0.7070949762589616
+    },
+    {
+      "Bin": "0,8–0,9",
+      "Count": 206,
+      "Accuracy": 0.8349514563106796,
+      "Mean_confidence": 0.8568632067886967
+    },
+    {
+      "Bin": "0,9–1,0",
+      "Count": 2173,
+      "Accuracy": 0.9820524620340543,
+      "Mean_confidence": 0.9815321433597736
+    }
+  ],
+  "tree_accuracy": 0.8202288667404947
+}

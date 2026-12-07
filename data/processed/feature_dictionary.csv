@@ -1,0 +1,17 @@
+Feature,Ten_VI,Nhom
+Area,Diện tích,Kích thước
+Perimeter,Chu vi,Kích thước
+MajorAxisLength,Trục dài,Kích thước
+MinorAxisLength,Trục ngắn,Kích thước
+ConvexArea,Diện tích lồi,Kích thước
+EquivDiameter,Đường kính tương đương,Kích thước
+AspectRatio,Tỉ lệ trục,Hình dạng
+Eccentricity,Độ lệch tâm,Hình dạng
+Extent,Độ đầy (Extent),Hình dạng
+Solidity,Độ lồi (Solidity),Hình dạng
+Roundness,Độ tròn,Hình dạng
+Compactness,Độ đặc,Hình dạng
+ShapeFactor1,SF1,Hệ số hình dạng
+ShapeFactor2,SF2,Hệ số hình dạng
+ShapeFactor3,SF3,Hệ số hình dạng
+ShapeFactor4,SF4,Hệ số hình dạng

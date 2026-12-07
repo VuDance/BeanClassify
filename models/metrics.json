@@ -1,0 +1,480 @@
+{
+  "n_train": 10834,
+  "n_test": 2709,
+  "n_features": 16,
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "baseline_majority": {
+    "accuracy": 0.2617201919527501,
+    "macro_f1": 0.05926607038368303,
+    "weighted_f1": 0.10857789121971903,
+    "balanced_accuracy": 0.14285714285714285
+  },
+  "tuning": {
+    "RandomForest": {
+      "best_params": {
+        "max_depth": "None",
+        "max_features": "sqrt",
+        "min_samples_leaf": "1"
+      },
+      "best_cv_macro_f1": 0.9339785491876009,
+      "search_seconds": 53.6,
+      "n_candidates": 4
+    },
+    "SVM": {
+      "best_params": {
+        "svc__C": "10",
+        "svc__gamma": "scale"
+      },
+      "best_cv_macro_f1": 0.9413839332003162,
+      "search_seconds": 13.0,
+      "n_candidates": 9
+    },
+    "NeuralNetwork": {
+      "best_params": {
+        "mlp__alpha": "0.001",
+        "mlp__hidden_layer_sizes": "(128, 64)"
+      },
+      "best_cv_macro_f1": 0.9425648425430562,
+      "search_seconds": 17.9,
+      "n_candidates": 4
+    }
+  },
+  "models": {
+    "RandomForest": {
+      "accuracy": 0.9169435215946844,
+      "macro_f1": 0.9289313401732154,
+      "weighted_f1": 0.9169109914945596,
+      "balanced_accuracy": 0.9290978984134262,
+      "top3_accuracy": 0.997046880767811,
+      "cv_accuracy_mean": 0.9232050811701248,
+      "cv_accuracy_std": 0.0036568422822726952,
+      "cv_macro_f1_mean": 0.9348468691461631,
+      "cv_macro_f1_std": 0.0039669374350702015,
+      "cv_balanced_acc_mean": 0.9348584185128915,
+      "cv_balanced_acc_std": 0.004332161018066318,
+      "cv_seconds": 24.0,
+      "fit_seconds": 10.4,
+      "predict_seconds": 0.12
+    },
+    "SVM": {
+      "accuracy": 0.9239571797711332,
+      "macro_f1": 0.9346842206228985,
+      "weighted_f1": 0.9240601853346204,
+      "balanced_accuracy": 0.9357607842904739,
+      "top3_accuracy": 0.9981543004798819,
+      "cv_accuracy_mean": 0.9289281299574197,
+      "cv_accuracy_std": 0.007825825569358175,
+      "cv_macro_f1_mean": 0.9413032369708153,
+      "cv_macro_f1_std": 0.007213978223627035,
+      "cv_balanced_acc_mean": 0.9416393717027878,
+      "cv_balanced_acc_std": 0.0070784307127750405,
+      "cv_seconds": 2.0,
+      "fit_seconds": 1.8,
+      "predict_seconds": 0.28
+    },
+    "NeuralNetwork": {
+      "accuracy": 0.9213732004429679,
+      "macro_f1": 0.9313339338955858,
+      "weighted_f1": 0.921479607786891,
+      "balanced_accuracy": 0.9305091593862264,
+      "top3_accuracy": 0.997046880767811,
+      "cv_accuracy_mean": 0.9331736732597286,
+      "cv_accuracy_std": 0.003957962621012148,
+      "cv_macro_f1_mean": 0.9437469720817553,
+      "cv_macro_f1_std": 0.0031810281236277285,
+      "cv_balanced_acc_mean": 0.9422705582410122,
+      "cv_balanced_acc_std": 0.003232962773225417,
+      "cv_seconds": 15.5,
+      "fit_seconds": 3.6,
+      "predict_seconds": 0.0
+    }
+  },
+  "best_model": "SVM",
+  "selection": "macro-F1 trên tập kiểm thử (ưu tiên), sau đó accuracy",
+  "per_class_best": [
+    {
+      "Class": "BARBUNYA",
+      "Precision": 0.9135338345864662,
+      "Recall": 0.9169811320754717,
+      "F1": 0.9152542372881356,
+      "Support": 265
+    },
+    {
+      "Class": "BOMBAY",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 104
+    },
+    {
+      "Class": "CALI",
+      "Precision": 0.9244712990936556,
+      "Recall": 0.9386503067484663,
+      "F1": 0.9315068493150684,
+      "Support": 326
+    },
+    {
+      "Class": "DERMASON",
+      "Precision": 0.934402332361516,
+      "Recall": 0.9040902679830748,
+      "F1": 0.9189964157706093,
+      "Support": 709
+    },
+    {
+      "Class": "HOROZ",
+      "Precision": 0.9667590027700831,
+      "Recall": 0.9381720430107527,
+      "F1": 0.9522510231923602,
+      "Support": 372
+    },
+    {
+      "Class": "SEKER",
+      "Precision": 0.9307875894988067,
+      "Recall": 0.9605911330049262,
+      "F1": 0.9454545454545454,
+      "Support": 406
+    },
+    {
+      "Class": "SIRA",
+      "Precision": 0.8671586715867159,
+      "Recall": 0.8918406072106262,
+      "F1": 0.8793264733395697,
+      "Support": 527
+    }
+  ],
+  "confusion_best": [
+    [
+      243,
+      0,
+      14,
+      0,
+      0,
+      3,
+      5
+    ],
+    [
+      0,
+      104,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      11,
+      0,
+      306,
+      0,
+      6,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      641,
+      0,
+      15,
+      53
+    ],
+    [
+      3,
+      0,
+      8,
+      5,
+      349,
+      0,
+      7
+    ],
+    [
+      5,
+      0,
+      1,
+      4,
+      0,
+      390,
+      6
+    ],
+    [
+      4,
+      0,
+      2,
+      36,
+      6,
+      9,
+      470
+    ]
+  ],
+  "model_sizes_mb": {
+    "RandomForest": 11.3,
+    "SVM": 0.27,
+    "NeuralNetwork": 0.26
+  },
+  "invariant_model": {
+    "accuracy": 0.7751937984496124,
+    "macro_f1": 0.7571892624480484,
+    "weighted_f1": 0.7788937419811011,
+    "balanced_accuracy": 0.7770387738068794,
+    "top3_accuracy": 0.9778516057585825,
+    "cv_accuracy_mean": 0.7793065290189747,
+    "cv_macro_f1_mean": 0.7633946414295065,
+    "features": [
+      "AspectRatio",
+      "Eccentricity",
+      "Extent",
+      "Solidity",
+      "Roundness",
+      "Compactness",
+      "ShapeFactor3",
+      "ShapeFactor4"
+    ],
+    "correct": 2100,
+    "total": 2709
+  },
+  "improvements": [
+    {
+      "Phuong_an": "Baseline (mô hình tốt nhất)",
+      "accuracy": 0.9239571797711332,
+      "macro_f1": 0.9346842206228985,
+      "weighted_f1": 0.9240601853346204,
+      "balanced_accuracy": 0.9357607842904739,
+      "top3_accuracy": NaN,
+      "Delta_macroF1": 0.0
+    },
+    {
+      "Phuong_an": "Soft-voting (RF+SVM+MLP)",
+      "accuracy": 0.9239571797711332,
+      "macro_f1": 0.9354525511155621,
+      "weighted_f1": 0.9240321432266004,
+      "balanced_accuracy": 0.9349537312360434,
+      "top3_accuracy": 0.9977851605758582,
+      "Delta_macroF1": 0.0007683304926636714
+    },
+    {
+      "Phuong_an": "+4 đặc trưng tương tác",
+      "accuracy": 0.9250645994832042,
+      "macro_f1": 0.9356682888461815,
+      "weighted_f1": 0.9251567063764121,
+      "balanced_accuracy": 0.9367411487299366,
+      "top3_accuracy": 0.9981543004798819,
+      "Delta_macroF1": 0.0009840682232830078
+    }
+  ],
+  "balanced_experiment": [
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Đầy đủ – không cân bằng",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.9180509413067552,
+      "Macro_F1": 0.9294559102770474,
+      "Balanced_Accuracy": 0.9284150651474408,
+      "Recall_gap": 0.14421252371916504,
+      "Macro_vs_Weighted_gap": 0.011462245404906035,
+      "Recall_BARBUNYA": 0.8943396226415095,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9325153374233128,
+      "Recall_DERMASON": 0.922425952045134,
+      "Recall_HOROZ": 0.9381720430107527,
+      "Recall_SEKER": 0.9556650246305419,
+      "Recall_SIRA": 0.855787476280835
+    },
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Đầy đủ – không cân bằng",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9340659340659341,
+      "Macro_F1": 0.9340662915419339,
+      "Balanced_Accuracy": 0.9340659340659341,
+      "Recall_gap": 0.125,
+      "Macro_vs_Weighted_gap": 1.1102230246251565e-16,
+      "Recall_BARBUNYA": 0.9230769230769231,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9038461538461539,
+      "Recall_DERMASON": 0.9134615384615384,
+      "Recall_HOROZ": 0.9519230769230769,
+      "Recall_SEKER": 0.9711538461538461,
+      "Recall_SIRA": 0.875
+    },
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Đầy đủ – class_weight='balanced'",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.9169435215946844,
+      "Macro_F1": 0.9288736568189542,
+      "Balanced_Accuracy": 0.9291132960351008,
+      "Recall_gap": 0.13282732447817835,
+      "Macro_vs_Weighted_gap": 0.011947110045801845,
+      "Recall_BARBUNYA": 0.8981132075471698,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9325153374233128,
+      "Recall_DERMASON": 0.9040902679830748,
+      "Recall_HOROZ": 0.946236559139785,
+      "Recall_SEKER": 0.9556650246305419,
+      "Recall_SIRA": 0.8671726755218216
+    },
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Đầy đủ – class_weight='balanced'",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9313186813186813,
+      "Macro_F1": 0.9311582994042213,
+      "Balanced_Accuracy": 0.9313186813186813,
+      "Recall_gap": 0.125,
+      "Macro_vs_Weighted_gap": -1.1102230246251565e-16,
+      "Recall_BARBUNYA": 0.9230769230769231,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9038461538461539,
+      "Recall_DERMASON": 0.8846153846153846,
+      "Recall_HOROZ": 0.9615384615384616,
+      "Recall_SEKER": 0.9711538461538461,
+      "Recall_SIRA": 0.875
+    },
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Undersampling – cân bằng",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.914359542266519,
+      "Macro_F1": 0.9267231496645757,
+      "Balanced_Accuracy": 0.9273550560228063,
+      "Recall_gap": 0.1309297912713473,
+      "Macro_vs_Weighted_gap": 0.0122318312252645,
+      "Recall_BARBUNYA": 0.909433962264151,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9202453987730062,
+      "Recall_DERMASON": 0.8984485190409027,
+      "Recall_HOROZ": 0.9435483870967742,
+      "Recall_SEKER": 0.9507389162561576,
+      "Recall_SIRA": 0.8690702087286527
+    },
+    {
+      "Model": "RandomForest",
+      "Chien_luoc": "Undersampling – cân bằng",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9285714285714286,
+      "Macro_F1": 0.9285002984793695,
+      "Balanced_Accuracy": 0.9285714285714286,
+      "Recall_gap": 0.13461538461538458,
+      "Macro_vs_Weighted_gap": -1.1102230246251565e-16,
+      "Recall_BARBUNYA": 0.9326923076923077,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.8846153846153846,
+      "Recall_DERMASON": 0.8653846153846154,
+      "Recall_HOROZ": 0.9519230769230769,
+      "Recall_SEKER": 0.9711538461538461,
+      "Recall_SIRA": 0.8942307692307693
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Đầy đủ – không cân bằng",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.9235880398671097,
+      "Macro_F1": 0.9347267661661783,
+      "Balanced_Accuracy": 0.9340051426555059,
+      "Recall_gap": 0.12903225806451613,
+      "Macro_vs_Weighted_gap": 0.011104969114498653,
+      "Recall_BARBUNYA": 0.9132075471698113,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9386503067484663,
+      "Recall_DERMASON": 0.923836389280677,
+      "Recall_HOROZ": 0.9381720430107527,
+      "Recall_SEKER": 0.9532019704433498,
+      "Recall_SIRA": 0.8709677419354839
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Đầy đủ – không cân bằng",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9368131868131868,
+      "Macro_F1": 0.9369415983497288,
+      "Balanced_Accuracy": 0.9368131868131868,
+      "Recall_gap": 0.10576923076923073,
+      "Macro_vs_Weighted_gap": 0.0,
+      "Recall_BARBUNYA": 0.9326923076923077,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9038461538461539,
+      "Recall_DERMASON": 0.9230769230769231,
+      "Recall_HOROZ": 0.9519230769230769,
+      "Recall_SEKER": 0.9519230769230769,
+      "Recall_SIRA": 0.8942307692307693
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Đầy đủ – class_weight='balanced'",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.9239571797711332,
+      "Macro_F1": 0.9346842206228985,
+      "Balanced_Accuracy": 0.9357607842904739,
+      "Recall_gap": 0.10815939278937381,
+      "Macro_vs_Weighted_gap": 0.010624035288278044,
+      "Recall_BARBUNYA": 0.9169811320754717,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9386503067484663,
+      "Recall_DERMASON": 0.9040902679830748,
+      "Recall_HOROZ": 0.9381720430107527,
+      "Recall_SEKER": 0.9605911330049262,
+      "Recall_SIRA": 0.8918406072106262
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Đầy đủ – class_weight='balanced'",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9354395604395604,
+      "Macro_F1": 0.9354276153736844,
+      "Balanced_Accuracy": 0.9354395604395604,
+      "Recall_gap": 0.11538461538461542,
+      "Macro_vs_Weighted_gap": 1.1102230246251565e-16,
+      "Recall_BARBUNYA": 0.9326923076923077,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9134615384615384,
+      "Recall_DERMASON": 0.8846153846153846,
+      "Recall_HOROZ": 0.9519230769230769,
+      "Recall_SEKER": 0.9615384615384616,
+      "Recall_SIRA": 0.9038461538461539
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Undersampling – cân bằng",
+      "Tap_kiem_thu": "Test tự nhiên",
+      "Accuracy": 0.9210040605389442,
+      "Macro_F1": 0.9316375849381654,
+      "Balanced_Accuracy": 0.933607114828703,
+      "Recall_gap": 0.11195445920303604,
+      "Macro_vs_Weighted_gap": 0.010469085608834527,
+      "Recall_BARBUNYA": 0.9320754716981132,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.9233128834355828,
+      "Recall_DERMASON": 0.9026798307475318,
+      "Recall_HOROZ": 0.9408602150537635,
+      "Recall_SEKER": 0.9482758620689655,
+      "Recall_SIRA": 0.888045540796964
+    },
+    {
+      "Model": "SVM",
+      "Chien_luoc": "Undersampling – cân bằng",
+      "Tap_kiem_thu": "Test cân bằng",
+      "Accuracy": 0.9258241758241759,
+      "Macro_F1": 0.9259635057844241,
+      "Balanced_Accuracy": 0.9258241758241759,
+      "Recall_gap": 0.13461538461538458,
+      "Macro_vs_Weighted_gap": 1.1102230246251565e-16,
+      "Recall_BARBUNYA": 0.9423076923076923,
+      "Recall_BOMBAY": 1.0,
+      "Recall_CALI": 0.8942307692307693,
+      "Recall_DERMASON": 0.8653846153846154,
+      "Recall_HOROZ": 0.9423076923076923,
+      "Recall_SEKER": 0.9326923076923077,
+      "Recall_SIRA": 0.9038461538461539
+    }
+  ],
+  "balanced_note": "So sánh 3 chiến lược trên cùng tập kiểm thử; test cân bằng lấy 104 mẫu/lớp."
+}

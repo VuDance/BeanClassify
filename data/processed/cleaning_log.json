@@ -1,0 +1,72 @@
+{
+  "raw_rows": 13611,
+  "missing_values": 0,
+  "duplicate_rows_removed": 68,
+  "rows_after_dedupe": 13543,
+  "invalid_value_counts": {
+    "Area > 0": 0,
+    "Perimeter > 0": 0,
+    "MajorAxisLength > 0": 0,
+    "MinorAxisLength > 0": 0,
+    "Minor <= Major": 0,
+    "ConvexArea >= Area": 0,
+    "0 < Solidity <= 1": 0,
+    "0 < Extent <= 1": 0,
+    "0 < Roundness <= 1": 0,
+    "0 <= Eccentricity <= 1": 0
+  },
+  "invalid_value_total": 0,
+  "max_relative_error_derived_features": {
+    "AspectRatio = Major/Minor": 0.0,
+    "Eccentricity = sqrt(1-(Minor/Major)^2)": 8.873619924981296e-16,
+    "Roundness = 4*pi*Area/Perimeter^2": 0.0,
+    "Compactness = EquivDiameter/Major": 1.5992466731079725e-16,
+    "Solidity = Area/ConvexArea": 1.1237776979138169e-16,
+    "EquivDiameter = sqrt(4*Area/pi)": 2.6510468381780536e-16,
+    "SF1 = Major/Area": 2.0546912609796254e-16,
+    "SF2 = Area/Major^3": 4.127778657451837e-16,
+    "SF3 = 4*Area/(pi*Major^2)": 2.1997915521051434e-16,
+    "SF4 = 4*Area/(pi*Major*Minor)": 3.354166126003768e-16
+  },
+  "outliers": {
+    "iqr_rows": 300,
+    "iforest_rows": 271,
+    "any_rows": 555,
+    "any_share_pct": 4.1
+  },
+  "classes": {
+    "DERMASON": 3546,
+    "SIRA": 2636,
+    "SEKER": 2027,
+    "HOROZ": 1860,
+    "CALI": 1630,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522
+  },
+  "class_imbalance_ratio": 6.79,
+  "split": {
+    "train_rows": 10834,
+    "test_rows": 2709,
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_class_counts": {
+      "DERMASON": 2837,
+      "SIRA": 2109,
+      "SEKER": 1621,
+      "HOROZ": 1488,
+      "CALI": 1304,
+      "BARBUNYA": 1057,
+      "BOMBAY": 418
+    },
+    "test_class_counts": {
+      "DERMASON": 709,
+      "SIRA": 527,
+      "SEKER": 406,
+      "HOROZ": 372,
+      "CALI": 326,
+      "BARBUNYA": 265,
+      "BOMBAY": 104
+    },
+    "train_test_feature_overlap": 0
+  }
+}
